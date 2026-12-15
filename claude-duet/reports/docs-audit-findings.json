@@ -1,0 +1,157 @@
+{
+ "repo": "yogaedu-org__dmv-kavacham-study-tool",
+ "tracked_files": 182,
+ "opdocs": [
+  {
+   "file": "CHANGELOG.md",
+   "lines": 154,
+   "last_commit": "2026-07-18"
+  },
+  {
+   "file": "CLAUDE.md",
+   "lines": 22,
+   "last_commit": "2026-10-16"
+  },
+  {
+   "file": "README.md",
+   "lines": 122,
+   "last_commit": "2026-10-16"
+  },
+  {
+   "file": "rnd/35-sung-translation/README.md",
+   "lines": 33,
+   "last_commit": "2026-07-22"
+  },
+  {
+   "file": "rnd/kavacham-audio-alignment/README.md",
+   "lines": 9,
+   "last_commit": "2026-07-22"
+  },
+  {
+   "file": "rnd/kavacham-audio-alignment/dmv-kavacham/README.md",
+   "lines": 28,
+   "last_commit": "2026-07-22"
+  }
+ ],
+ "opdoc_count": 6,
+ "code_files": 49,
+ "env_in_code": 0,
+ "has_config": true,
+ "tests": 3,
+ "test_timing": false,
+ "last_commit": "2026-11-12",
+ "default_branch": "main",
+ "hardcoded_total": 10,
+ "findings": [
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/dmv-kavacham/README.md",
+   "line": 17,
+   "text": "bench/align.py",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/align_kavacham_padas.py",
+   "line": 32,
+   "text": "REPO = r\"C:\\Users\\kaanchan\\Projects\\Yoga\\Navaratri Online Sadhana\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/align_kavacham_padas.py",
+   "line": 33,
+   "text": "SHRUTI_BENCH = r\"C:\\Users\\kaanchan\\Projects\\AI\\shruti-transcript\\bench\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/align_kavacham_padas.py",
+   "line": 34,
+   "text": "FF = r\"C:\\Users\\kaanchan\\bin\\FFmpeg\\ffmpeg-latest\\bin\\ffmpeg.exe\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/apply_kavacham_review.py",
+   "line": 24,
+   "text": "REPO = r\"C:\\Users\\kaanchan\\Projects\\Yoga\\Navaratri Online Sadhana\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/apply_kavacham_review.py",
+   "line": 26,
+   "text": "FF = r\"C:\\Users\\kaanchan\\bin\\FFmpeg\\ffmpeg-latest\\bin\\ffmpeg.exe\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/build_kavacham_review.py",
+   "line": 17,
+   "text": "REPO = r\"C:\\Users\\kaanchan\\Projects\\Yoga\\Navaratri Online Sadhana\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/build_kavacham_review.py",
+   "line": 20,
+   "text": "FF = r\"C:\\Users\\kaanchan\\bin\\FFmpeg\\ffmpeg-latest\\bin\\ffmpeg.exe\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/build_kavacham_review.py",
+   "line": 21,
+   "text": "LANGSEG_PY = r\"C:\\Users\\kaanchan\\miniconda3\\envs\\langseg\\python.exe\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/snap_kavacham_ends.py",
+   "line": 18,
+   "text": "REPO = r\"C:\\Users\\kaanchan\\Projects\\Yoga\\Navaratri Online Sadhana\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "hardcoded-setting",
+   "severity": "medium",
+   "file": "rnd/kavacham-audio-alignment/scripts/snap_kavacham_ends.py",
+   "line": 20,
+   "text": "FF = r\"C:\\Users\\kaanchan\\bin\\FFmpeg\\ffmpeg-latest\\bin\\ffmpeg.exe\"",
+   "evidence": "repo has config files but this value is a literal in code (KA standard: everything from config)",
+   "guess": true
+  },
+  {
+   "kind": "tests-no-runtime",
+   "severity": "medium",
+   "file": "tests/controls-overflow.mjs",
+   "line": 0,
+   "text": "3 test files, no sign any of them report run time",
+   "evidence": "KA standard: every long-running test, harness or suite reports how long it took",
+   "guess": true
+  }
+ ],
+ "ignored_local_refs": 1,
+ "seconds": 0.1
+}
