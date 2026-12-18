@@ -2,6 +2,8 @@
 
 > TL;DR Gap map of this repo's documentation, checked against its code, config and history on 2026-12-15. Proposals only: nothing in the docs was changed. Tracked in kaanchan/mooladhara epic #1284.
 
+> **Correction, 2026-12-18 (KA on a call):** the push-to-a-branch rule is for Claude Duet's own work only. It does not override this repo's own push rules: KA works on main in some repos on purpose, for fast iteration. So every finding below that calls a push or commit to main "wrong", "stale" or "not compliant" is withdrawn. Steps that push to main here stay as they are.
+
 - Default branch at audit: `main`, last commit 2026-11-12; 182 tracked files, 6 operational docs (README, CLAUDE.md/AGENTS.md, docs/, specs, setup guides; content such as chapters and transcripts excluded).
 - Sources: a mechanical pass (`docaudit.py`, 0.1 s for this repo) over every operational doc, plus, where present below, a judgment pass by a Claude reviewer who read the main docs and checked claims against code. Mechanical leads are leads, not verdicts: in the repos reviewed by hand, roughly half of the path and push leads were false alarms (relative paths, other repos, runtime files).
 - Full machine-readable findings: `claude-duet/reports/docs-audit-findings.json` on this branch.
