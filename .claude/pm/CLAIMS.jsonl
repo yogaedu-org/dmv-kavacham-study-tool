@@ -5,4 +5,6 @@
 {"ts": "2026-11-09T10:17:04Z", "agent": "swarm 20261109T155129-dmv-kavacham-study-tool", "issue": 50, "status": "done", "commit": "e9f3c70", "branch": "wave28/dmv-3", "note": "sw-assets test"}
 {"ts": "2026-11-09T10:20:49Z", "agent": "swarm 20261109T155129-dmv-kavacham-study-tool", "issue": 50, "status": "done", "commit": "b1c69e1", "branch": "wave28/dmv-1", "note": "font scale storage guard"}
 {"ts": "2026-11-09T10:25:00Z", "agent": "swarm 20261109T155129-dmv-kavacham-study-tool", "issue": 50, "status": "done", "commit": "d036231", "branch": "wave28/dmv-4", "note": "sw fetch hardening"}
+{"ts": "2026-11-09T19:31:08Z", "agent": "wave-29 fix agent", "issue": null, "status": "claimed", "note": "close wave-27 verifier gaps with saved evidence"}
+{"ts": "2026-11-09T19:35:52Z", "agent": "wave-29 fix agent", "issue": null, "status": "done", "commit": "1f88611", "branch": "wave29/fix-dmv-kavacham-study-tool", "note": "evidence saved; no code gap"}
 {"ts": "2026-12-24T15:22:07Z", "agent": "swarm 20261224T210334-dmv-kavacham-study-tool", "issue": 50, "status": "claimed", "note": "join main into PR 53 and merge"}
