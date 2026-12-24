@@ -1,0 +1,1 @@
+{"ts": "2026-12-24T15:22:36Z", "issue": 50, "step": "joined main into PR 53", "commit": "b024164", "resume": "run the ten checks from tests.yml, push wave28/dmv-4, set PR 53 base to main, mark ready, merge, then verify 45/51/52; no publish, no stamp"}
