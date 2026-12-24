@@ -8,3 +8,4 @@
 {"ts": "2026-11-09T19:31:08Z", "agent": "wave-29 fix agent", "issue": null, "status": "claimed", "note": "close wave-27 verifier gaps with saved evidence"}
 {"ts": "2026-11-09T19:35:52Z", "agent": "wave-29 fix agent", "issue": null, "status": "done", "commit": "1f88611", "branch": "wave29/fix-dmv-kavacham-study-tool", "note": "evidence saved; no code gap"}
 {"ts": "2026-12-24T15:22:07Z", "agent": "swarm 20261224T210334-dmv-kavacham-study-tool", "issue": 50, "status": "claimed", "note": "join main into PR 53 and merge"}
+{"ts": "2026-12-24T15:22:36Z", "agent": "swarm 20261224T210334-dmv-kavacham-study-tool", "issue": 50, "status": "done", "commit": "b024164", "branch": "wave28/dmv-4", "note": "main joined into PR 53"}
